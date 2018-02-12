@@ -1,2 +1,3 @@
-this is my example of interactive systems and performance
-[turtle](https://youtu.be/xXci9Oqv6y0?t=185)
+
+
+This is my digital journal for Tech Interactive Media Design.
